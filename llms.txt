@@ -445,7 +445,7 @@ Zaměření jsou výrobní a technické firmy, včetně podpůrných rolí v nic
 ## Aktuální volné pozice (70)
 Každá pozice má vlastní stránku s popisem a formulářem pro reakci. Úplný přehled s filtry: https://www.sintera.cz/pozice/
 
-- [Projektový manažer ve výrobě](https://www.sintera.cz/pozice/901.html): Výroba a průmysl · Management · Liberecký kraj
+- [Projektový manažer](https://www.sintera.cz/pozice/901.html): Výroba a průmysl · Management · Liberecký kraj
 - [Obchodní ředitel](https://www.sintera.cz/pozice/900.html): Prodej a obchod · Management · Jihomoravský kraj
 - [Mistr (m/ž)](https://www.sintera.cz/pozice/899.html): Výroba a průmysl · Management · Středočeský kraj
 - [Mistr (m/ž)](https://www.sintera.cz/pozice/898.html): Výroba a průmysl · Management · Praha

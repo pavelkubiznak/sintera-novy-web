@@ -1,8 +1,8 @@
 {
   "positions": [
     {
-      "id": 901,
-      "t": "Projektový manažer ve výrobě",
+      "id": "901",
+      "t": "Projektový manažer",
       "o": "prumysl",
       "s": "man",
       "k": [
@@ -29,7 +29,7 @@
       ],
       "salaryRange": "",
       "salaryNote": "",
-      "cta": "Co jste ve výrobě pomohli dotáhnout vy? Napište Monice ze Sintery. Pro první kontakt stačí pár vět, klidně bez životopisu.",
+      "cta": "Pokud vás láká vést projekty, které mají skutečný dopad na výrobu, ozvěte se nám. Rádi si s vámi diskrétně promluvíme o tom, co už máte za sebou, jaké projekty by vás bavilo vést dál a jestli by vám tahle role dávala smysl. Stačí krátká zpráva i bez životopisu.",
       "featured": false,
       "archiv": false
     },
