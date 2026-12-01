@@ -1,6 +1,37 @@
 {
   "positions": [
     {
+      "id": 901,
+      "t": "Projektový manažer ve výrobě",
+      "o": "prumysl",
+      "s": "man",
+      "k": [],
+      "bonus": "",
+      "rezim": "",
+      "datePosted": "2026-12-01",
+      "validThrough": "",
+      "employmentType": "FULL_TIME",
+      "intro": "Od prvního vzorku až do série. Celý projekt ve vašich rukou.",
+      "whyTalk": "Pomáhali jste zavést nový díl, rozjet výrobní linku nebo dotáhnout změnu ve výrobě? Možná už vedete celé projekty, možná jste zatím měli na starosti jednu jejich část. Tady dostanete vlastní projekt a povedete ho od zadání až po spuštění sériové výroby.",
+      "responsibilities": [
+        "Propojíte technologii, kvalitu a výrobu a domluvíte s kolegy, co je potřeba udělat, kdo to převezme a do kdy.",
+        "Se zákazníkem budete řešit průběh projektu, termíny a otevřené otázky.",
+        "Když se něco zadrhne, dáte dohromady lidi, kteří mohou najít řešení, a domluvíte další postup."
+      ],
+      "mustHave": [
+        "Projektovým manažerům a inženýrům, koordinátorům, technologům, lídrům z kvality, industrializace či náběhu výroby i lidem z dalších technických rolí. Počítá se i zkušenost s jednou částí projektu, třeba se vzorkováním, zaváděním nové linky nebo koordinací změny ve výrobě. Důležité je, za co jste sami odpovídali, jak jste spolupracovali s dalšími odděleními a jestli se domluvíte anglicky."
+      ],
+      "niceToHave": [],
+      "offer": [
+        "Vlastní projekty, nadstandardní platové ohodnocení a pracovní smlouvu na dobu neurčitou. K tomu pružnou pracovní dobu, pět týdnů dovolené, závodní stravování, příspěvek na dopravu, kartu MultiSport a řadu dalších benefitů."
+      ],
+      "salaryRange": "",
+      "salaryNote": "",
+      "cta": "Co jste ve výrobě pomohli dotáhnout vy? Napište Monice ze Sintery. Pro první kontakt stačí pár vět, klidně bez životopisu.",
+      "featured": false,
+      "archiv": false
+    },
+    {
       "id": 900,
       "t": "Obchodní ředitel",
       "o": "obchod",
