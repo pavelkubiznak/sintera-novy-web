@@ -442,9 +442,10 @@ Zaměření jsou výrobní a technické firmy, včetně podpůrných rolí v nic
 - [Dlouhodobé partnerství napříč obory](https://www.sintera.cz/case-studies/dlouhodobe-partnerstvi-napric-obory/): Manažerské pozice a odborní specialisté · Certifikace, zkušebnictví a automotive · Praha a další regiony. Reference potvrzují dlouhodobou spolupráci, přesnost profilů a obsazené seniorní pozice.
 - [Search řízený detailním briefem](https://www.sintera.cz/case-studies/search-rizeny-detailnim-briefem/): Inženýři kvality a technické role · Automotive · Středočeský kraj. Lepší vytipování uchazečů a pružná reakce při změně profilu za pochodu.
 
-## Aktuální volné pozice (70)
+## Aktuální volné pozice (71)
 Každá pozice má vlastní stránku s popisem a formulářem pro reakci. Úplný přehled s filtry: https://www.sintera.cz/pozice/
 
+- [IT specialista](https://www.sintera.cz/pozice/902.html): Technika a vývoj · Specialisté a technici · Liberecký kraj
 - [Projektový manažer](https://www.sintera.cz/pozice/901.html): Výroba a průmysl · Management · Liberecký kraj
 - [Obchodní ředitel](https://www.sintera.cz/pozice/900.html): Prodej a obchod · Management · Jihomoravský kraj
 - [Mistr (m/ž)](https://www.sintera.cz/pozice/899.html): Výroba a průmysl · Management · Středočeský kraj

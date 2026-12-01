@@ -1,6 +1,41 @@
 {
   "positions": [
     {
+      "id": 902,
+      "t": "IT specialista",
+      "o": "technika",
+      "s": "spec",
+      "k": [
+        "Liberecký kraj"
+      ],
+      "bonus": "",
+      "rezim": "",
+      "datePosted": "2026-12-01",
+      "validThrough": "",
+      "employmentType": "FULL_TIME",
+      "intro": "Baví vás mít věci v IT na starosti od nastavení až po každodenní provoz?",
+      "whyTalk": "Převezmete správu části firemního IT. Budete se starat o servery a aplikace, pomáhat kolegům, když jim něco nefunguje, a zapojíte se i do výběru techniky a zavádění nových řešení.",
+      "responsibilities": [
+        "Spravovat Windows servery, nastavovat aplikace, které na nich běží, a sledovat jejich provoz.",
+        "Starat se o firemní sítě, připravovat počítače a notebooky pro kolegy a udržovat další IT vybavení.",
+        "Pomáhat kolegům při potížích s připojením, počítačem nebo softwarem a hledat příčiny opakovaných závad.",
+        "Zajišťovat zálohování a ochranu firemních dat a s centrálním IT navrhovat, jak správu a zabezpečení zlepšit.",
+        "Domlouvat s kolegy, jakou techniku potřebují, zajišťovat její nákup včetně výběru dodavatelů a zapojovat se do zavádění nových IT řešení."
+      ],
+      "mustHave": [
+        "Pokud máte praxi v IT, tahle role by vám mohla sednout. Ať už máte zkušenost z výroby, banky, školy nebo jiné firmy, zajímá nás, co jste měli na starosti a jaké problémy jste řešili."
+      ],
+      "niceToHave": [],
+      "offer": [
+        "Samostatnou správu části firemního IT, prostor pro vlastní návrhy a zapojení do nových projektů. Pracovní smlouvu na dobu neurčitou a nástup podle dohody. K tomu pět týdnů dovolené, závodní stravování, příspěvek na dopravu a na penzijní připojištění a kartu MultiSport."
+      ],
+      "salaryRange": "",
+      "salaryNote": "",
+      "cta": "Pokud vás láká mít ve správě IT víc prostoru, ozvěte se nám. Rádi si s vámi diskrétně promluvíme o tom, co už máte za sebou, čemu byste se chtěli věnovat dál a jestli by vám tahle role dávala smysl. Stačí krátká zpráva i bez životopisu.",
+      "featured": false,
+      "archiv": false
+    },
+    {
       "id": "901",
       "t": "Projektový manažer",
       "o": "prumysl",
