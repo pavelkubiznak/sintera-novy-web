@@ -1,6 +1,42 @@
 {
   "positions": [
     {
+      "id": 903,
+      "t": "Manažer kvality",
+      "o": "kvalita",
+      "s": "man",
+      "k": [
+        "Liberecký kraj"
+      ],
+      "bonus": "",
+      "rezim": "",
+      "datePosted": "2026-12-04",
+      "validThrough": "",
+      "employmentType": "FULL_TIME",
+      "intro": "Kvalita v celé firmě bude ve vašich rukou.",
+      "whyTalk": "Převezmete řízení kvality i vedení týmu. Určíte, které změny mají přednost, a s kolegy z dalších oddělení nastavíte, jak se budou řešit neshody, předcházet opakovaným problémům a ověřovat, že náprava funguje.",
+      "responsibilities": [
+        "Převezmete odpovědnost za kvalitu jako celek a nastavíte, jak s ní budou jednotlivá oddělení pracovat.",
+        "Povedete tým kvality, určíte jeho priority a podpoříte rozvoj lidí.",
+        "Budete řešit neshody a reklamace od zjištění příčiny až po ověření, že náprava funguje.",
+        "Zkoordinujete audity a s vedením proberete výsledky i to, kde je potřeba něco změnit."
+      ],
+      "mustHave": [
+        "Máte zkušenost s vedením lidí a nesli jste odpovědnost za kvalitu. Možná už vedete celé oddělení, možná máte na starosti jednu oblast a chcete převzít širší roli. Umíte najít příčinu problému, domluvit se s kolegy z různých oddělení a společně dotáhnout řešení. Domluvíte se anglicky."
+      ],
+      "niceToHave": [],
+      "offer": [
+        "Zajímavé projekty v zavedené společnosti s dobrým jménem. Budete mít prostor měnit způsob, jakým firma řeší neshody, předchází opakovaným problémům a zlepšuje kvalitu napříč odděleními.",
+        "Vlastní tým a přímou spolupráci s vedením. Dostanete odpovědnost za kvalitu jako celek a prostor rozhodovat o prioritách a dotahovat změny do praxe.",
+        "Nadstandardní finanční ohodnocení, firemní automobil a řadu dalších výhod."
+      ],
+      "salaryRange": "",
+      "salaryNote": "",
+      "cta": "Pokud vás láká převzít vedení kvality, ozvěte se nám. Rádi si s vámi diskrétně promluvíme o tom, co se vám už podařilo posunout a jaká práce by vás v kvalitě bavila dál. Stačí krátká zpráva i bez životopisu.",
+      "featured": false,
+      "archiv": false
+    },
+    {
       "id": 902,
       "t": "IT specialista",
       "o": "technika",
